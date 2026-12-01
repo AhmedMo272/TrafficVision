@@ -1,0 +1,2700 @@
+{
+    "project": "TrafficVision",
+    "model": "YOLO11n",
+    "tracker": "ByteTrack",
+    "generated_at": "2026-12-01T20:58:24.103890",
+    "video": {
+        "filename": "traffic_video.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0
+    },
+    "processing": {
+        "total_frames": 9188,
+        "processed_frames": 9184,
+        "processing_time_seconds": 622.15,
+        "processing_fps": 14.76
+    },
+    "total_unique_vehicles": 1060,
+    "vehicle_counts": {
+        "car": 708,
+        "motorcycle": 3,
+        "bus": 77,
+        "truck": 272
+    },
+    "currently_visible": 15,
+    "timeline": [
+        {
+            "second": 0,
+            "time": "00:00",
+            "vehicles": 9,
+            "car": 9,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 1,
+            "time": "00:01",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 2,
+            "time": "00:02",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 3,
+            "time": "00:03",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 4,
+            "time": "00:04",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 5,
+            "time": "00:05",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 6,
+            "time": "00:06",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 7,
+            "time": "00:07",
+            "vehicles": 6,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 8,
+            "time": "00:08",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 9,
+            "time": "00:09",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 10,
+            "time": "00:10",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 11,
+            "time": "00:11",
+            "vehicles": 3,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 12,
+            "time": "00:12",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 13,
+            "time": "00:13",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 14,
+            "time": "00:14",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 15,
+            "time": "00:15",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 16,
+            "time": "00:16",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 17,
+            "time": "00:17",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 18,
+            "time": "00:18",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 19,
+            "time": "00:19",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 20,
+            "time": "00:20",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 21,
+            "time": "00:21",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 22,
+            "time": "00:22",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 23,
+            "time": "00:23",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 24,
+            "time": "00:24",
+            "vehicles": 4,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 25,
+            "time": "00:25",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 26,
+            "time": "00:26",
+            "vehicles": 7,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 0
+        },
+        {
+            "second": 27,
+            "time": "00:27",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 28,
+            "time": "00:28",
+            "vehicles": 5,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 5
+        },
+        {
+            "second": 29,
+            "time": "00:29",
+            "vehicles": 2,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 30,
+            "time": "00:30",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 4
+        },
+        {
+            "second": 31,
+            "time": "00:31",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 32,
+            "time": "00:32",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 33,
+            "time": "00:33",
+            "vehicles": 3,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 34,
+            "time": "00:34",
+            "vehicles": 5,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 3
+        },
+        {
+            "second": 35,
+            "time": "00:35",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 36,
+            "time": "00:36",
+            "vehicles": 5,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 37,
+            "time": "00:37",
+            "vehicles": 6,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 38,
+            "time": "00:38",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 39,
+            "time": "00:39",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 40,
+            "time": "00:40",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 41,
+            "time": "00:41",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 42,
+            "time": "00:42",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 43,
+            "time": "00:43",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 44,
+            "time": "00:44",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 45,
+            "time": "00:45",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 46,
+            "time": "00:46",
+            "vehicles": 7,
+            "car": 3,
+            "motorcycle": 2,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 47,
+            "time": "00:47",
+            "vehicles": 9,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 3
+        },
+        {
+            "second": 48,
+            "time": "00:48",
+            "vehicles": 10,
+            "car": 8,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 49,
+            "time": "00:49",
+            "vehicles": 5,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 1
+        },
+        {
+            "second": 50,
+            "time": "00:50",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 51,
+            "time": "00:51",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 4
+        },
+        {
+            "second": 52,
+            "time": "00:52",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 53,
+            "time": "00:53",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 54,
+            "time": "00:54",
+            "vehicles": 4,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 1
+        },
+        {
+            "second": 55,
+            "time": "00:55",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 56,
+            "time": "00:56",
+            "vehicles": 6,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 57,
+            "time": "00:57",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 58,
+            "time": "00:58",
+            "vehicles": 10,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 3,
+            "truck": 4
+        },
+        {
+            "second": 59,
+            "time": "00:59",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 60,
+            "time": "01:00",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 61,
+            "time": "01:01",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 62,
+            "time": "01:02",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 63,
+            "time": "01:03",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 64,
+            "time": "01:04",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 65,
+            "time": "01:05",
+            "vehicles": 6,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 66,
+            "time": "01:06",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 67,
+            "time": "01:07",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 68,
+            "time": "01:08",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 69,
+            "time": "01:09",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 70,
+            "time": "01:10",
+            "vehicles": 5,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 4
+        },
+        {
+            "second": 71,
+            "time": "01:11",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 72,
+            "time": "01:12",
+            "vehicles": 6,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 73,
+            "time": "01:13",
+            "vehicles": 8,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 3
+        },
+        {
+            "second": 74,
+            "time": "01:14",
+            "vehicles": 4,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 75,
+            "time": "01:15",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 76,
+            "time": "01:16",
+            "vehicles": 8,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 4
+        },
+        {
+            "second": 77,
+            "time": "01:17",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 79,
+            "time": "01:19",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 81,
+            "time": "01:21",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 82,
+            "time": "01:22",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 83,
+            "time": "01:23",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 84,
+            "time": "01:24",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 85,
+            "time": "01:25",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 86,
+            "time": "01:26",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 87,
+            "time": "01:27",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 88,
+            "time": "01:28",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 89,
+            "time": "01:29",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 90,
+            "time": "01:30",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 91,
+            "time": "01:31",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 92,
+            "time": "01:32",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 93,
+            "time": "01:33",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 94,
+            "time": "01:34",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 95,
+            "time": "01:35",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 96,
+            "time": "01:36",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 97,
+            "time": "01:37",
+            "vehicles": 6,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 98,
+            "time": "01:38",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 99,
+            "time": "01:39",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 100,
+            "time": "01:40",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 101,
+            "time": "01:41",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 102,
+            "time": "01:42",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 104,
+            "time": "01:44",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 106,
+            "time": "01:46",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 107,
+            "time": "01:47",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 108,
+            "time": "01:48",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 109,
+            "time": "01:49",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 110,
+            "time": "01:50",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 111,
+            "time": "01:51",
+            "vehicles": 7,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 3,
+            "truck": 1
+        },
+        {
+            "second": 112,
+            "time": "01:52",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 113,
+            "time": "01:53",
+            "vehicles": 6,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 114,
+            "time": "01:54",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 115,
+            "time": "01:55",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 116,
+            "time": "01:56",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 117,
+            "time": "01:57",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 118,
+            "time": "01:58",
+            "vehicles": 2,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 120,
+            "time": "02:00",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 121,
+            "time": "02:01",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 122,
+            "time": "02:02",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 123,
+            "time": "02:03",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 124,
+            "time": "02:04",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 125,
+            "time": "02:05",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 126,
+            "time": "02:06",
+            "vehicles": 6,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 128,
+            "time": "02:08",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 129,
+            "time": "02:09",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 130,
+            "time": "02:10",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 131,
+            "time": "02:11",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 132,
+            "time": "02:12",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 133,
+            "time": "02:13",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 134,
+            "time": "02:14",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 135,
+            "time": "02:15",
+            "vehicles": 5,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 136,
+            "time": "02:16",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 137,
+            "time": "02:17",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 138,
+            "time": "02:18",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 3
+        },
+        {
+            "second": 139,
+            "time": "02:19",
+            "vehicles": 7,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 140,
+            "time": "02:20",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 141,
+            "time": "02:21",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 142,
+            "time": "02:22",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 143,
+            "time": "02:23",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 144,
+            "time": "02:24",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 145,
+            "time": "02:25",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 146,
+            "time": "02:26",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 147,
+            "time": "02:27",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 148,
+            "time": "02:28",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 149,
+            "time": "02:29",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 150,
+            "time": "02:30",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 151,
+            "time": "02:31",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 152,
+            "time": "02:32",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 153,
+            "time": "02:33",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 154,
+            "time": "02:34",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 155,
+            "time": "02:35",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 156,
+            "time": "02:36",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 157,
+            "time": "02:37",
+            "vehicles": 6,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 158,
+            "time": "02:38",
+            "vehicles": 8,
+            "car": 6,
+            "motorcycle": 1,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 159,
+            "time": "02:39",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 160,
+            "time": "02:40",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 161,
+            "time": "02:41",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 162,
+            "time": "02:42",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 163,
+            "time": "02:43",
+            "vehicles": 5,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 164,
+            "time": "02:44",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 165,
+            "time": "02:45",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 166,
+            "time": "02:46",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 167,
+            "time": "02:47",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 168,
+            "time": "02:48",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 169,
+            "time": "02:49",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 170,
+            "time": "02:50",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 3
+        },
+        {
+            "second": 171,
+            "time": "02:51",
+            "vehicles": 6,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 4
+        },
+        {
+            "second": 172,
+            "time": "02:52",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 173,
+            "time": "02:53",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 174,
+            "time": "02:54",
+            "vehicles": 5,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 175,
+            "time": "02:55",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 176,
+            "time": "02:56",
+            "vehicles": 8,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 3
+        },
+        {
+            "second": 177,
+            "time": "02:57",
+            "vehicles": 10,
+            "car": 8,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 178,
+            "time": "02:58",
+            "vehicles": 2,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 179,
+            "time": "02:59",
+            "vehicles": 6,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 180,
+            "time": "03:00",
+            "vehicles": 7,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 181,
+            "time": "03:01",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 182,
+            "time": "03:02",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 183,
+            "time": "03:03",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 184,
+            "time": "03:04",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 185,
+            "time": "03:05",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 186,
+            "time": "03:06",
+            "vehicles": 6,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 187,
+            "time": "03:07",
+            "vehicles": 5,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 188,
+            "time": "03:08",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 189,
+            "time": "03:09",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 190,
+            "time": "03:10",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 191,
+            "time": "03:11",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 192,
+            "time": "03:12",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 2
+        },
+        {
+            "second": 193,
+            "time": "03:13",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 194,
+            "time": "03:14",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 195,
+            "time": "03:15",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 196,
+            "time": "03:16",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 197,
+            "time": "03:17",
+            "vehicles": 6,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 198,
+            "time": "03:18",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 199,
+            "time": "03:19",
+            "vehicles": 4,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 3,
+            "truck": 1
+        },
+        {
+            "second": 200,
+            "time": "03:20",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 201,
+            "time": "03:21",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 202,
+            "time": "03:22",
+            "vehicles": 8,
+            "car": 7,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 203,
+            "time": "03:23",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 204,
+            "time": "03:24",
+            "vehicles": 6,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 205,
+            "time": "03:25",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 206,
+            "time": "03:26",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 207,
+            "time": "03:27",
+            "vehicles": 6,
+            "car": 5,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 208,
+            "time": "03:28",
+            "vehicles": 11,
+            "car": 7,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 2
+        },
+        {
+            "second": 209,
+            "time": "03:29",
+            "vehicles": 7,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 5
+        },
+        {
+            "second": 210,
+            "time": "03:30",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 211,
+            "time": "03:31",
+            "vehicles": 11,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 4
+        },
+        {
+            "second": 212,
+            "time": "03:32",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 213,
+            "time": "03:33",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 214,
+            "time": "03:34",
+            "vehicles": 6,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 215,
+            "time": "03:35",
+            "vehicles": 4,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 4
+        },
+        {
+            "second": 216,
+            "time": "03:36",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 217,
+            "time": "03:37",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 218,
+            "time": "03:38",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 219,
+            "time": "03:39",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 220,
+            "time": "03:40",
+            "vehicles": 5,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 3
+        },
+        {
+            "second": 221,
+            "time": "03:41",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 0
+        },
+        {
+            "second": 222,
+            "time": "03:42",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 223,
+            "time": "03:43",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 224,
+            "time": "03:44",
+            "vehicles": 6,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 5
+        },
+        {
+            "second": 225,
+            "time": "03:45",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 226,
+            "time": "03:46",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 227,
+            "time": "03:47",
+            "vehicles": 6,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 4,
+            "truck": 0
+        },
+        {
+            "second": 228,
+            "time": "03:48",
+            "vehicles": 4,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 229,
+            "time": "03:49",
+            "vehicles": 3,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 230,
+            "time": "03:50",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 231,
+            "time": "03:51",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 233,
+            "time": "03:53",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 237,
+            "time": "03:57",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 238,
+            "time": "03:58",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 239,
+            "time": "03:59",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 240,
+            "time": "04:00",
+            "vehicles": 3,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 241,
+            "time": "04:01",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 243,
+            "time": "04:03",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 244,
+            "time": "04:04",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 245,
+            "time": "04:05",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 247,
+            "time": "04:07",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 249,
+            "time": "04:09",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 251,
+            "time": "04:11",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 252,
+            "time": "04:12",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 253,
+            "time": "04:13",
+            "vehicles": 7,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 2
+        },
+        {
+            "second": 254,
+            "time": "04:14",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 255,
+            "time": "04:15",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 256,
+            "time": "04:16",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 257,
+            "time": "04:17",
+            "vehicles": 7,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 258,
+            "time": "04:18",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 259,
+            "time": "04:19",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 260,
+            "time": "04:20",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 261,
+            "time": "04:21",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 262,
+            "time": "04:22",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 263,
+            "time": "04:23",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 264,
+            "time": "04:24",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 265,
+            "time": "04:25",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 266,
+            "time": "04:26",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 267,
+            "time": "04:27",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 268,
+            "time": "04:28",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 269,
+            "time": "04:29",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 270,
+            "time": "04:30",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 271,
+            "time": "04:31",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 1
+        },
+        {
+            "second": 272,
+            "time": "04:32",
+            "vehicles": 7,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 4
+        },
+        {
+            "second": 273,
+            "time": "04:33",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 274,
+            "time": "04:34",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 275,
+            "time": "04:35",
+            "vehicles": 7,
+            "car": 7,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 276,
+            "time": "04:36",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 277,
+            "time": "04:37",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 278,
+            "time": "04:38",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 279,
+            "time": "04:39",
+            "vehicles": 7,
+            "car": 6,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 280,
+            "time": "04:40",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 281,
+            "time": "04:41",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 282,
+            "time": "04:42",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 283,
+            "time": "04:43",
+            "vehicles": 5,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 285,
+            "time": "04:45",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 286,
+            "time": "04:46",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 289,
+            "time": "04:49",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 290,
+            "time": "04:50",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 291,
+            "time": "04:51",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 292,
+            "time": "04:52",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 293,
+            "time": "04:53",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 294,
+            "time": "04:54",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 295,
+            "time": "04:55",
+            "vehicles": 4,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 2
+        },
+        {
+            "second": 296,
+            "time": "04:56",
+            "vehicles": 1,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 297,
+            "time": "04:57",
+            "vehicles": 2,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 298,
+            "time": "04:58",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 299,
+            "time": "04:59",
+            "vehicles": 3,
+            "car": 2,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 300,
+            "time": "05:00",
+            "vehicles": 8,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 2,
+            "truck": 2
+        },
+        {
+            "second": 301,
+            "time": "05:01",
+            "vehicles": 3,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 302,
+            "time": "05:02",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 1,
+            "truck": 0
+        },
+        {
+            "second": 303,
+            "time": "05:03",
+            "vehicles": 2,
+            "car": 1,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 304,
+            "time": "05:04",
+            "vehicles": 4,
+            "car": 4,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 0
+        },
+        {
+            "second": 305,
+            "time": "05:05",
+            "vehicles": 4,
+            "car": 3,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        },
+        {
+            "second": 306,
+            "time": "05:06",
+            "vehicles": 1,
+            "car": 0,
+            "motorcycle": 0,
+            "bus": 0,
+            "truck": 1
+        }
+    ],
+    "recent_activities": [
+        {
+            "track_id": 6190,
+            "vehicle_type": "car",
+            "time": "05:03",
+            "frame": 9116
+        },
+        {
+            "track_id": 6192,
+            "vehicle_type": "car",
+            "time": "05:04",
+            "frame": 9126
+        },
+        {
+            "track_id": 6195,
+            "vehicle_type": "car",
+            "time": "05:04",
+            "frame": 9128
+        },
+        {
+            "track_id": 6210,
+            "vehicle_type": "car",
+            "time": "05:04",
+            "frame": 9149
+        },
+        {
+            "track_id": 6211,
+            "vehicle_type": "car",
+            "time": "05:04",
+            "frame": 9150
+        },
+        {
+            "track_id": 6213,
+            "vehicle_type": "car",
+            "time": "05:05",
+            "frame": 9151
+        },
+        {
+            "track_id": 6214,
+            "vehicle_type": "car",
+            "time": "05:05",
+            "frame": 9151
+        },
+        {
+            "track_id": 6217,
+            "vehicle_type": "car",
+            "time": "05:05",
+            "frame": 9159
+        },
+        {
+            "track_id": 6224,
+            "vehicle_type": "truck",
+            "time": "05:05",
+            "frame": 9170
+        },
+        {
+            "track_id": 6238,
+            "vehicle_type": "truck",
+            "time": "05:06",
+            "frame": 9183
+        }
+    ]
+}
